@@ -1,6 +1,105 @@
 {
-  "updated_at": "2026-12-02T08:37:07.302130+00:00",
+  "updated_at": "2026-12-03T10:41:43.887803+00:00",
   "items": [
+    {
+      "id": "fc9bbe1f632dd218",
+      "title": "Sharp China: Purges Unseen in a Half-Century; Stock Market Rescue; Jensen Goes to Washington; US Warns Companies Doing Business in China",
+      "link": "https://sinocism.com/p/sharp-china-purges-unseen-in-a-half",
+      "source": "Sinocism",
+      "category": "newsletter",
+      "published": "2026-12-03T10:00:43+00:00",
+      "summary": "This episode of Sharp China is outside the paywall."
+    },
+    {
+      "id": "1acadfd3d2e921f1",
+      "title": "Henry Huiyao Wang: The case for a 5-way summit at the G20 in Miami",
+      "link": "https://www.pekingnology.com/p/henry-huiyao-wang-the-case-for-a",
+      "source": "Pekingnology",
+      "category": "newsletter",
+      "published": "2026-12-03T09:36:54+00:00",
+      "summary": "CCG&#8217;s president says &#8220;Gathering the leaders of the five Security Council permanent members presents a chance to reform the UN into a meaningful force for peace.&#8221;"
+    },
+    {
+      "id": "e8adba3e573b9d7e",
+      "title": "DeepSeek publishes the first real economics of running AI on Huawei chips",
+      "link": "https://triviumchina.com/2026/12/03/deepseek-publishes-the-first-real-economics-of-running-ai-on-huawei-chips/",
+      "source": "Trivium China",
+      "category": "newsletter",
+      "published": "2026-12-03T09:06:19+00:00",
+      "summary": "It takes nearly three Huawei chips to do one Nvidia chip’s work. But in China, Huawei’s chips may be the better buy. On December 1, DeepSeek open-sourced the software for running its V4.1 Flash model on Huawei’s Ascend chips. ICYDK: AI chips do two jobs: Training builds models Inference runs models... Username Password Remember Me… <a href=\"https://triviumchina.com/2026/12/03/deepseek-publishes-th"
+    },
+    {
+      "id": "ad25912838e225df",
+      "title": "Beijing establishes new chemicals SOE, China Specialty Chemicals Group",
+      "link": "https://triviumchina.com/2026/12/03/212822/",
+      "source": "Trivium China",
+      "category": "newsletter",
+      "published": "2026-12-03T05:59:08+00:00",
+      "summary": "Beijing wants to break China's dependence on foreign specialty chemicals. On December 2, the state assets regulator (SASAC) announced the establishment of China Specialty Chemicals Group. The new SOE will reportedly absorb assets from existing chemicals, defense, and aerospace conglomerates (Caixin..."
+    },
+    {
+      "id": "65578973ccd9edf6",
+      "title": "Day 2 of Kim’s PRC visit; Premier Li’s 1+10 Dialogue; New Chemicals SOE; Nvidia-gate",
+      "link": "https://sinocism.com/p/day-2-of-kims-prc-visit-premier-lis",
+      "source": "Sinocism",
+      "category": "newsletter",
+      "published": "2026-12-02T22:57:36+00:00",
+      "summary": "In this issue:\n\n1. Day two of Kim&#8217;s PRC visit\n\n2. 1+10 Dialogue\n\n3. New specialty chemicals SOE\n\n4. Another Central Committee member goes down\n\n5. Nvidia-gate"
+    },
+    {
+      "id": "b2831212e893ab4c",
+      "title": "Vanke seeks second bond extension as state shareholder support dwindles",
+      "link": "https://triviumchina.com/2026/12/02/vanke-seeks-second-bond-extension-as-state-shareholder-support-dwindles/",
+      "source": "Trivium China",
+      "category": "newsletter",
+      "published": "2026-12-02T15:01:55+00:00",
+      "summary": "Cash-strapped developer Vanke is asking bondholders for another reprieve. The latest: With an RMB 1.2 billion onshore bond payment due in mid-December, Vanke has called a December 8 bondholder meeting to seek a second repayment extension. Back in January, holders of the same note agreed to a one-ye..."
+    },
+    {
+      "id": "5d9f483f821a4373",
+      "title": "Infrastructure’s share of local government bond issuance rises",
+      "link": "https://triviumchina.com/2026/12/02/infrastructures-share-of-local-government-bond-issuance-rises/",
+      "source": "Trivium China",
+      "category": "newsletter",
+      "published": "2026-12-02T14:56:25+00:00",
+      "summary": "Local governments are channeling a growing share of bond issuance toward infrastructure spending. The latest: In November, local government special-purpose bonds (SPBs) earmarked for infrastructure spending (excluding land buybacks) hit RMB 327.2 billion, up 5.7% y/y. Meanwhile, total SPB issuance ..."
+    },
+    {
+      "id": "303aaec0015b97b0",
+      "title": "The Indonesians Paid $1 to Open Claude Accounts for Chinese Strangers",
+      "link": "https://www.chinatalk.media/p/the-indonesians-paid-1-to-open-claude",
+      "source": "ChinaTalk",
+      "category": "newsletter",
+      "published": "2026-12-02T10:50:26+00:00",
+      "summary": "Anthropic bans access to Claude from China. Sellers trek through Indonesian villages by motorcycle to find people willing to open accounts for Chinese users, for pay."
+    },
+    {
+      "id": "997820106fc1eb5a",
+      "title": "Beijing bets on AI and industrial clusters to scale biomanufacturing sector",
+      "link": "https://triviumchina.com/2026/12/02/beijing-bets-on-ai-and-industrial-clusters-to-scale-biomanufacturing-sector/",
+      "source": "Trivium China",
+      "category": "newsletter",
+      "published": "2026-12-02T09:58:43+00:00",
+      "summary": "Beijing wants to double China's biomanufacturing output by 2030. On November 30, the Ministry of Industry and Information Technology (MIIT) and three other agencies released China's first dedicated biomanufacturing five-year plan. ICYDK: Biomanufacturing uses biological processes to make products r..."
+    },
+    {
+      "id": "b597fb0d64f9f555",
+      "title": "MofCom opens consultation on the EU’s carbon border levy",
+      "link": "https://triviumchina.com/2026/12/02/mofcom-opens-consultation-on-the-eus-carbon-border-levy/",
+      "source": "Trivium China",
+      "category": "newsletter",
+      "published": "2026-12-02T09:45:37+00:00",
+      "summary": "Beijing is building its case against the EU’s carbon border levy. On December 1, the commerce ministry (MofCom) asked Chinese firms to detail how the EU’s carbon border adjustment mechanism (CBAM) and its proposed expansion will impact their exports. Comments close on December 31. ICYDK: CBAM tops..."
+    },
+    {
+      "id": "5fed6cffec4d53c8",
+      "title": "Xi rolls out the red carpet for Kim Jong Un",
+      "link": "https://triviumchina.com/2026/12/02/xi-rolls-out-the-red-carpet-for-kim-jong-un/",
+      "source": "Trivium China",
+      "category": "newsletter",
+      "published": "2026-12-02T09:35:59+00:00",
+      "summary": "Beijing is willing to live with a nuclear-armed North Korea. On December 1, Xi Jinping held talks with North Korean leader Kim Jong Un in Beijing. You don't see this every day: Kim is the first North Korean leader to receive the honor of a state visit since 1982. Some context: Pyongyang has been coz..."
+    },
     {
       "id": "f45c028386c81051",
       "title": "Kim-Xi meeting; Micro-drama rectification; Latest issue of Qiushi; Response to US business risk advisory",
@@ -17,7 +116,7 @@
       "source": "Trivium China",
       "category": "newsletter",
       "published": "2026-12-01T12:42:59+00:00",
-      "summary": "November's PMI data delivered another month of contradictory signals. A quick refresher: Headline PMI figures reflect month-on-month changes in manufacturing conditions as reported by companies. Readings above 50 indicate improvement, while readings below 50 signal deterioration. In our research no... Username Password Remember Me &#160; &#160; Forgot Password"
+      "summary": "November's PMI data delivered another month of contradictory signals. A quick refresher: Headline PMI figures reflect month-on-month changes in manufacturing conditions as reported by companies. Readings above 50 indicate improvement, while readings below 50 signal deterioration. In our research no..."
     },
     {
       "id": "dad85445fd1a8b42",
