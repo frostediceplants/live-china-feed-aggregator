@@ -1,6 +1,51 @@
 {
-  "updated_at": "2026-12-03T10:41:43.887803+00:00",
+  "updated_at": "2026-12-04T07:15:33.345827+00:00",
   "items": [
+    {
+      "id": "4062e83836b5415a",
+      "title": "Podcast | Beijing’s stock rescue risks underdelivering",
+      "link": "https://triviumchina.com/2026/12/04/podcast-beijings-stock-rescue-risks-underdelivering/",
+      "source": "Trivium China",
+      "category": "newsletter",
+      "published": "2026-12-03T23:50:55+00:00",
+      "summary": "Chinese stocks peaked in late June at their highest level since 2021, and have slid ever since. Beijing spent November trying to stop the fall. The PBoC reactivated its two stock-support tools, cut the margin lending ratio, and promised more buybacks - but the market kept sliding. That changed on ... Username Password Remember Me… <a href=\"https://triviumchina.com/2026/12/04/podcast-beijings-stock"
+    },
+    {
+      "id": "322f6de08cb84976",
+      "title": "Kim visit ends; PBoC on AI financing; Nvidia-gate",
+      "link": "https://sinocism.com/p/kim-visit-ends-pboc-on-ai-financing",
+      "source": "Sinocism",
+      "category": "newsletter",
+      "published": "2026-12-03T22:41:02+00:00",
+      "summary": "Huang repeated his view that Nvidia should be able to sell prior generation chips to China. But does that make sense when unreleased models trained on Blackwells led the US National Security Agency to issue this advisory?\n\nFrontier SI companies have engaged with the U.S. government to responsibly disclose recent discoveries that impact the security of some cryptographic systems currently in use. T"
+    },
+    {
+      "id": "a9cd53d1789e67be",
+      "title": "PBoC lending to policy banks ticks up",
+      "link": "https://triviumchina.com/2026/12/03/pboc-lending-to-policy-banks-ticks-up/",
+      "source": "Trivium China",
+      "category": "newsletter",
+      "published": "2026-12-03T13:53:36+00:00",
+      "summary": "Central bank (PBoC) lending to the policy banks rose last month but not enough to meaningfully boost infrastructure. At the end of November, the total outstanding funds lent by the PBoC under its pledged supplementary lending (PSL) facility stood at RMB 729.6 billion, up RMB 104.1 billion from a mon..."
+    },
+    {
+      "id": "4cc3e605681540a1",
+      "title": "Nine agencies issue guidelines on AI in urban governance",
+      "link": "https://triviumchina.com/2026/12/03/nine-agencies-issue-guidelines-on-ai-in-urban-governance/",
+      "source": "Trivium China",
+      "category": "newsletter",
+      "published": "2026-12-03T12:52:34+00:00",
+      "summary": "On December 2, the housing ministry and eight other agencies released guidelines on integrating AI into urban governance through 2030. ICYDK: The government is already a major customer for China’s AI industry (Southern Weekly). Governments accounted for nearly 30% of the disclosed value of large-mo..."
+    },
+    {
+      "id": "603419c083265e5c",
+      "title": "If US AI slows down, what happens to Chinese AI?",
+      "link": "https://www.chinatalk.media/p/if-us-ai-slows-down-what-happens",
+      "source": "ChinaTalk",
+      "category": "newsletter",
+      "published": "2026-12-03T10:58:26+00:00",
+      "summary": "Maybe the &#8220;but China&#8221; dilemma isn&#8217;t such a dilemma"
+    },
     {
       "id": "fc9bbe1f632dd218",
       "title": "Sharp China: Purges Unseen in a Half-Century; Stock Market Rescue; Jensen Goes to Washington; US Warns Companies Doing Business in China",
@@ -26,7 +71,7 @@
       "source": "Trivium China",
       "category": "newsletter",
       "published": "2026-12-03T09:06:19+00:00",
-      "summary": "It takes nearly three Huawei chips to do one Nvidia chip’s work. But in China, Huawei’s chips may be the better buy. On December 1, DeepSeek open-sourced the software for running its V4.1 Flash model on Huawei’s Ascend chips. ICYDK: AI chips do two jobs: Training builds models Inference runs models... Username Password Remember Me… <a href=\"https://triviumchina.com/2026/12/03/deepseek-publishes-th"
+      "summary": "It takes nearly three Huawei chips to do one Nvidia chip’s work. But in China, Huawei’s chips may be the better buy. On December 1, DeepSeek open-sourced the software for running its V4.1 Flash model on Huawei’s Ascend chips. ICYDK: AI chips do two jobs: Training builds models Inference runs models..."
     },
     {
       "id": "ad25912838e225df",
@@ -35,7 +80,7 @@
       "source": "Trivium China",
       "category": "newsletter",
       "published": "2026-12-03T05:59:08+00:00",
-      "summary": "Beijing wants to break China's dependence on foreign specialty chemicals. On December 2, the state assets regulator (SASAC) announced the establishment of China Specialty Chemicals Group. The new SOE will reportedly absorb assets from existing chemicals, defense, and aerospace conglomerates (Caixin..."
+      "summary": "Beijing wants to break China's dependence on foreign specialty chemicals. On December 2, the state assets regulator (SASAC) announced the establishment of China Specialty Chemicals Group. The new state-owned enterprise (SOE) will reportedly absorb assets from existing chemicals, defense, and aerosp..."
     },
     {
       "id": "65578973ccd9edf6",
@@ -63,6 +108,15 @@
       "category": "newsletter",
       "published": "2026-12-02T14:56:25+00:00",
       "summary": "Local governments are channeling a growing share of bond issuance toward infrastructure spending. The latest: In November, local government special-purpose bonds (SPBs) earmarked for infrastructure spending (excluding land buybacks) hit RMB 327.2 billion, up 5.7% y/y. Meanwhile, total SPB issuance ..."
+    },
+    {
+      "id": "c39212e377e2bd44",
+      "title": "Xi Jinping on China’s internet governance",
+      "link": "https://www.eastisread.com/p/xi-jinping-on-chinas-internet-governance",
+      "source": "East Is Read",
+      "category": "newsletter",
+      "published": "2026-12-02T14:42:16+00:00",
+      "summary": "In a just-published 2025 speech to the Politburo, Xi called for the internet to become &#8220;a vital front for ideological guidance, moral cultivation, and cultural inheritance&#8221;."
     },
     {
       "id": "303aaec0015b97b0",
@@ -272,6 +326,15 @@
       "summary": "On Tuesday, the Party's top disciplinary authorities announced that Shanghai Party Secretary Chen Jining is under investigation for suspected serious violations of discipline and law. Chen is the fourth of the original 24 members of the 20th Politburo to come under investigation, following military..."
     },
     {
+      "id": "94cfc147127d70e8",
+      "title": "Justin Yifu Lin on How the Global South Can Catch Up",
+      "link": "https://www.eastisread.com/p/justin-yifu-lin-on-how-the-global",
+      "source": "East Is Read",
+      "category": "newsletter",
+      "published": "2026-11-29T12:20:31+00:00",
+      "summary": "The former World Bank chief economist on lessons from China's development experience, rethinking international development cooperation, and the opportunities presented by open-weights AI."
+    },
+    {
       "id": "2329c4ada736b49a",
       "title": "The sins of the parents",
       "link": "https://www.pekingnology.com/p/the-sins-of-the-parents",
@@ -317,6 +380,15 @@
       "summary": "Beijing is upgrading China's communications infrastructure to facilitate widespread AI adoption. On Thursday, three central government agencies, including the Ministry of Industry and Information Technology (MIIT), released a State Council-approved plan for developing next-generation communications ..."
     },
     {
+      "id": "c35bad591d926ac7",
+      "title": "Zhao Yide",
+      "link": "https://youshu.substack.com/p/zhao-yide",
+      "source": "Youshu",
+      "category": "newsletter",
+      "published": "2026-11-27T02:25:53+00:00",
+      "summary": "Shanghai-bound?"
+    },
+    {
       "id": "907da258885b8814",
       "title": "Netherlands pushes back on US MATCH Act in Beijing",
       "link": "https://triviumchina.com/2026/11/26/netherlands-pushes-back-on-us-match-act-in-beijing/",
@@ -351,6 +423,15 @@
       "category": "newsletter",
       "published": "2026-11-25T21:05:22+00:00",
       "summary": "In this issue:\n\n1. USTR Section 301 Investigation Report\n\n2. Nvidia fallout\n\n3. Dutch Foreign Minister in Beijing\n\n4. CICIR President on new types of security risks"
+    },
+    {
+      "id": "f3b8c7a34270c2db",
+      "title": "Guo Shuqing’s Proposal to Reform China’s Social Security",
+      "link": "https://www.eastisread.com/p/guo-shuqings-proposal-to-reform-chinas",
+      "source": "East Is Read",
+      "category": "newsletter",
+      "published": "2026-11-25T16:43:33+00:00",
+      "summary": "Former fiancial regulator calls for redirecting bond proceeds, tapping state firm shares & dividends, and reforming healthcare to to shore up household security."
     },
     {
       "id": "8ef7d4415645b777",
@@ -459,6 +540,15 @@
       "category": "newsletter",
       "published": "2026-11-24T08:58:12+00:00",
       "summary": "Nvidia reinstated Jensen Huang as chief executive on November 23, following intervention by US President Donald Trump. ICYMI: Huang resigned two weeks ago over an affair with a woman reportedly in contact with Chinese intelligence. Speaking to CNBC, Trump framed Huang’s reinstatement as critical to ..."
+    },
+    {
+      "id": "d9e79dc1958bf551",
+      "title": "Cai Fang: AGI is inevitable; economic crisis is not",
+      "link": "https://www.eastisread.com/p/cai-fang-agi-is-inevitable-economic",
+      "source": "East Is Read",
+      "category": "newsletter",
+      "published": "2026-11-24T07:50:01+00:00",
+      "summary": "Vice-minister-level economist at CASS calls for a rethink of human capital development, greater human&#8211;machine collaboration, and policies to promote income growth and a fairer distribution of income."
     },
     {
       "id": "5d2f97b5486f9f34",
@@ -630,6 +720,15 @@
       "category": "newsletter",
       "published": "2026-11-20T09:39:57+00:00",
       "summary": "Xi Jinping got US President Donald Trump and Russian President Vladimir Putin to sign a four-point declaration at their November 19 summit in Shenzhen. The joint Declaration Toward Peace calls for: Making the UN more effective Strengthening energy security and stabilizing supplies Respecting sovere..."
+    },
+    {
+      "id": "961ad53b59d187ea",
+      "title": "Jiandong Ju: An Institutional Blueprint for an Asia-Pacific Community (APC)",
+      "link": "https://www.eastisread.com/p/jiandong-ju-an-institutional-blueprint",
+      "source": "East Is Read",
+      "category": "newsletter",
+      "published": "2026-11-20T08:14:08+00:00",
+      "summary": "Tsinghua economist proposes a new economic organisation, which begins by China unilaterally eliminates import tariffs for eligible goods originating in other members without immediate reciprocity."
     },
     {
       "id": "22fff247d966f15a",
@@ -819,6 +918,15 @@
       "category": "newsletter",
       "published": "2026-11-17T14:21:45+00:00",
       "summary": "What happened: On November 17, a Chinese diplomat warned that Dutch restrictions on chipmaking equipment exports are casting a shadow over EU-China industrial policy talks. Qu Xun, minister-counsellor at China's Madrid embassy, said Beijing wants ASML tools, but only gets technology that is generat..."
+    },
+    {
+      "id": "772a1da9b46fb5f6",
+      "title": "Even Tencent Calls AI a “Life-or-Death” Fight",
+      "link": "https://www.eastisread.com/p/even-tencent-calls-ai-a-life-or-death",
+      "source": "East Is Read",
+      "category": "newsletter",
+      "published": "2026-11-17T12:53:13+00:00",
+      "summary": "WeChat still dominates Chinese digital life, yet Tencent&#8217;s top executives have sounded a rare public alarm&#8212;telling the entire company to &#8220;start over&#8221; for the AI era."
     },
     {
       "id": "fb132c3804273cf8",
