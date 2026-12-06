@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-06T03:02:57.399433+00:00",
+  "updated_at": "2026-12-06T11:57:05.307044+00:00",
   "items": [
+    {
+      "id": "f9b05691781cce4e",
+      "title": "A Spring Borrowed from the Future",
+      "link": "https://www.pekingnology.com/p/a-spring-borrowed-from-the-future",
+      "source": "Pekingnology",
+      "category": "newsletter",
+      "published": "2026-12-06T05:04:26+00:00",
+      "summary": "As China&#8217;s consumer trade-in subsidies lose momentum, a widely read Chinese commentary examines demand pulled forward, the concentration of corporate gains, and the households left behind."
+    },
     {
       "id": "86bdbad1ff9209ab",
       "title": "Influential economist calls for rate cuts",
@@ -7191,15 +7200,6 @@
       "category": "analysis",
       "published": "2016-02-02T19:09:35+00:00",
       "summary": "<p>Many worry that China’s ownership of American debt affords the Chinese economic leverage over the United States. This apprehension stems from a misunderstanding of sovereign debt and of how states derive power from their economic relations.</p>\n<p>The post <a href=\"https://chinapower.csis.org/us-debt/\">Is it a Risk for America that China Holds So Much U.S. Debt?</a> appeared first on <a href=\"h"
-    },
-    {
-      "id": "35fc716aa5aafbb4",
-      "title": "What Does China Really Spend on its Military?",
-      "link": "https://chinapower.csis.org/military-spending/",
-      "source": "China Power (CSIS)",
-      "category": "analysis",
-      "published": "2015-12-28T19:35:34+00:00",
-      "summary": "<p>China’s military budget provides insight into its expanding military capabilities. In terms of gauging relative military strength, defense budgets can be compared between countries and over a set period of time to assess overall trends.</p>\n<p>The post <a href=\"https://chinapower.csis.org/military-spending/\">What Does China Really Spend on its Military?</a> appeared first on <a href=\"https://ch"
     }
   ]
 }
