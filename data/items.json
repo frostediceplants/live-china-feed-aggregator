@@ -1,9 +1,54 @@
 {
-  "updated_at": "2026-12-08T11:18:25.912166+00:00",
+  "updated_at": "2026-12-08T22:33:41.861878+00:00",
   "items": [
+    {
+      "id": "100ba588049dc0d6",
+      "title": "Chris Johnson on Sinocism Live discussing PRC politics, the PLA, US-China, and Nvidia-gate",
+      "link": "https://sinocism.com/p/chris-johnson-on-sinocism-live-discussing",
+      "source": "Sinocism",
+      "category": "newsletter",
+      "published": "2026-12-08T20:00:18+00:00",
+      "summary": "A recording from Bill Bishop's live video"
+    },
+    {
+      "id": "b4cf0a71683c4566",
+      "title": "Z.ai founder Tang Jie on China's path to AGI with Large Language Models",
+      "link": "https://www.pekingnology.com/p/zai-founder-tang-jie-on-chinas-path",
+      "source": "Pekingnology",
+      "category": "newsletter",
+      "published": "2026-12-08T18:00:59+00:00",
+      "summary": "The Tsinghua professor discusses the evolution of large language models, their emerging capabilities, and the challenges and opportunities for Chinese LLM develpers."
+    },
+    {
+      "id": "b05deffeb0d14ffe",
+      "title": "Trade continues to soar, driven by chips and energy prices",
+      "link": "https://triviumchina.com/2026/12/08/trade-continues-to-soar-driven-by-chips-and-energy-prices/",
+      "source": "Trivium China",
+      "category": "newsletter",
+      "published": "2026-12-08T12:52:38+00:00",
+      "summary": "China's trade juggernaut posted another month of blockbuster growth – but the expansion continues to be driven by rising prices, not volume. Per trade data released by the customs bureau (GAC) on December 8: Exports surged 30.2% y/y in November, the third consecutive month of growth exceeding 30% I... Username Password Remember Me &#160; &#160;… <a href=\"https://triviumchina.com/2026/12/08/trade-c"
+    },
+    {
+      "id": "61691974e13412ed",
+      "title": "“National team” may have ramped up ETFs purchases to support stocks",
+      "link": "https://triviumchina.com/2026/12/08/national-team-may-have-ramped-up-etfs-purchases-to-support-stocks/",
+      "source": "Trivium China",
+      "category": "newsletter",
+      "published": "2026-12-08T12:40:27+00:00",
+      "summary": "The “national team” has had a busy couple of months...maybe. On December 7, The Paper reported that investment in equity exchange-traded funds (ETFs) listed on the Shanghai and Shenzhen stock exchanges increased by a net RMB 800 billion since early October. RMB 200 billion of that has been since No..."
+    },
     {
       "id": "1c4bddba9bd37c4e",
       "title": "Cyber Pearl Harbor + Industrial Espionage",
+      "link": "https://www.chinatalk.media/p/cyber-pearl-harbor-industrial-espionage",
+      "source": "ChinaTalk",
+      "category": "newsletter",
+      "published": "2026-12-08T10:54:28+00:00",
+      "summary": "David Cohen on encryption fears, industrial espionage, and AI"
+    },
+    {
+      "id": "b30f82e5fbbab60b",
+      "title": "The Day After Cyber Pearl Harbor",
       "link": "https://www.chinatalk.media/p/cyber-pearl-harbor-industrial-espionage",
       "source": "ChinaTalk",
       "category": "newsletter",
@@ -17,7 +62,7 @@
       "source": "Trivium China",
       "category": "newsletter",
       "published": "2026-12-08T08:32:05+00:00",
-      "summary": "Berlin wants more trade concessions from Beijing. On December 7, German Foreign Minister Johann Wadephul met with top diplomat Wang Yi, Party international liaison chief Liu Haixing, and Commerce Minister Wang Wentao in Beijing. Wadephul pressed Beijing to leverage its influence over Moscow to end ... Username Password Remember Me &#160; &#160; Forgot Password"
+      "summary": "Berlin wants more trade concessions from Beijing. On December 7, German Foreign Minister Johann Wadephul met with top diplomat Wang Yi, Party international liaison chief Liu Haixing, and Commerce Minister Wang Wentao in Beijing. Wadephul pressed Beijing to leverage its influence over Moscow to end ..."
     },
     {
       "id": "7eff480b9eaaa5b2",
@@ -7155,51 +7200,6 @@
       "category": "formal",
       "published": "2017-12-11T11:43:01+00:00",
       "summary": "Police in eastern China said on Monday they have smashed an operation that made more than 20 million yuan ($3 million) from selling fake Herbalife products."
-    },
-    {
-      "id": "bb07161878f93747",
-      "title": "Jack Ma Foundation pledges millions to boost rural education",
-      "link": "http://www.chinadaily.com.cn/a/201712/11/WS5a2e6ce6a3109f488237c965.html",
-      "source": "China Daily (PRC)",
-      "category": "formal",
-      "published": "2017-12-11T11:32:54+00:00",
-      "summary": "The Jack Ma Foundation has pledged to spend at least 300 million yuan ($45 million) in the next decade to staff rural schools with qualified teachers."
-    },
-    {
-      "id": "eb891cc95fca71cd",
-      "title": "New Party delegation from Taiwan visits mainland",
-      "link": "http://www.chinadaily.com.cn/a/201712/11/WS5a2e6a39a3109f488237c814.html",
-      "source": "China Daily (PRC)",
-      "category": "formal",
-      "published": "2017-12-11T11:21:27+00:00",
-      "summary": "The director of the State Council's Taiwan Affairs Office met with a delegation from Taiwan's New Party on Monday to promote peaceful development of cross-Straits relations."
-    },
-    {
-      "id": "9f22de897278552a",
-      "title": "NGO helps epileptic boy realize racing dream in Zhejiang",
-      "link": "http://www.chinadaily.com.cn/a/201712/11/WS5a2e62d8a3109f488237c209.html",
-      "source": "China Daily (PRC)",
-      "category": "formal",
-      "published": "2017-12-11T10:49:59+00:00",
-      "summary": "An NGO helped an epileptic boy from eastern China realize his dream to ride a race car on an international circuit on Monday."
-    },
-    {
-      "id": "0b3ab0f3cafc5f65",
-      "title": "Six killed in Hebei bath house fire",
-      "link": "http://www.chinadaily.com.cn/a/201712/11/WS5a2e6080a3109f488237c032.html",
-      "source": "China Daily (PRC)",
-      "category": "formal",
-      "published": "2017-12-11T10:39:59+00:00",
-      "summary": "Six people were killed on Sunday afternoon in a fire at a bath house in Yongnian district of Handan, Hebei province, authorities said on Monday."
-    },
-    {
-      "id": "9610b7ca034069fe",
-      "title": "Residents mobilized to protect environment in Tibet",
-      "link": "http://www.chinadaily.com.cn/a/201712/11/WS5a2e46f3a310eefe3e9a2fe0.html",
-      "source": "China Daily (PRC)",
-      "category": "formal",
-      "published": "2017-12-11T08:50:59+00:00",
-      "summary": "Residents of southwest China's Tibet autonomous region have been mobilized for government-paid patrolling jobs to protect the ecosystem on the \"roof of the world.\""
     }
   ]
 }
