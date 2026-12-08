@@ -1,6 +1,51 @@
 {
-  "updated_at": "2026-12-08T00:41:14.001422+00:00",
+  "updated_at": "2026-12-08T11:18:25.912166+00:00",
   "items": [
+    {
+      "id": "1c4bddba9bd37c4e",
+      "title": "Cyber Pearl Harbor + Industrial Espionage",
+      "link": "https://www.chinatalk.media/p/cyber-pearl-harbor-industrial-espionage",
+      "source": "ChinaTalk",
+      "category": "newsletter",
+      "published": "2026-12-08T10:54:28+00:00",
+      "summary": "David Cohen on encryption fears, industrial espionage, and AI"
+    },
+    {
+      "id": "829e05c7bd846f4b",
+      "title": "Wadephul presses Beijing for trade concessions beyond autos",
+      "link": "https://triviumchina.com/2026/12/08/wadephul-presses-beijing-for-trade-concessions-beyond-autos/",
+      "source": "Trivium China",
+      "category": "newsletter",
+      "published": "2026-12-08T08:32:05+00:00",
+      "summary": "Berlin wants more trade concessions from Beijing. On December 7, German Foreign Minister Johann Wadephul met with top diplomat Wang Yi, Party international liaison chief Liu Haixing, and Commerce Minister Wang Wentao in Beijing. Wadephul pressed Beijing to leverage its influence over Moscow to end ... Username Password Remember Me &#160; &#160; Forgot Password"
+    },
+    {
+      "id": "7eff480b9eaaa5b2",
+      "title": "Dutch minister rushes to Washington to stop MATCH Act",
+      "link": "https://triviumchina.com/2026/12/08/dutch-minister-rushes-to-washington-to-stop-match-act/",
+      "source": "Trivium China",
+      "category": "newsletter",
+      "published": "2026-12-08T08:27:10+00:00",
+      "summary": "What happened: Dutch Trade Minister Sjoerd Sjoerdsma will be in Washington on December 9-10 to lobby against the MATCH Act, skipping a royal state visit to Qatar to make the trip. His spokesperson said he will do \"everything in his power\" to get the bill off the table. Some context: The MATCH Act ..."
+    },
+    {
+      "id": "2102ce29ba9fa74a",
+      "title": "Bater takes over Ministry of Natural Resources",
+      "link": "https://triviumchina.com/2026/12/08/bater-takes-over-ministry-of-natural-resources/",
+      "source": "Trivium China",
+      "category": "newsletter",
+      "published": "2026-12-08T08:20:51+00:00",
+      "summary": "Something is amiss at the Ministry of Natural Resources (MNR). On December 7, Beijing appointed Bater, previously Hainan’s executive vice governor, as MNR Party secretary, replacing Liu Guohong. Liu had been in the job for barely four months and was never formally appointed minister. Authorities ha..."
+    },
+    {
+      "id": "498ab2876565a15d",
+      "title": "Zhang Guoqing takes over in Shanghai",
+      "link": "https://triviumchina.com/2026/12/08/zhang-guoqing-takes-over-in-shanghai/",
+      "source": "Trivium China",
+      "category": "newsletter",
+      "published": "2026-12-08T07:53:32+00:00",
+      "summary": "Zhang Guoqing is going places. On December 7, Beijing appointed Vice Premier Zhang to concurrently serve as Shanghai Party secretary, following Chen Jining’s abrupt downfall. There are two relevant precedents: In 2007, following the sacking of Shanghai Party Secretary Chen Liangyu, Beijing parachut..."
+    },
     {
       "id": "0ce4209f901e138a",
       "title": "Politburo meeting; Zhang Guoqing to Shanghai; Busy EU-China week",
@@ -26,7 +71,7 @@
       "source": "Trivium China",
       "category": "newsletter",
       "published": "2026-12-07T13:56:42+00:00",
-      "summary": "What happened: On December 3, DeepSeek published a safety policy outlining when it would hold back the weights of its most powerful models – then quietly pulled it from its website within about a day. It was the first frontier AI risk policy a Chinese developer has published for its own models. Th... Username Password… <a href=\"https://triviumchina.com/2026/12/07/deepseek-pulls-its-first-of-a-kind"
+      "summary": "What happened: On December 3, DeepSeek published a safety policy outlining when it would hold back the weights of its most powerful models – then quietly pulled it from its website within about a day. It was the first frontier AI risk policy a Chinese developer has published for its own models. Th..."
     },
     {
       "id": "42337acdbd61f11f",
@@ -7155,51 +7200,6 @@
       "category": "formal",
       "published": "2017-12-11T08:50:59+00:00",
       "summary": "Residents of southwest China's Tibet autonomous region have been mobilized for government-paid patrolling jobs to protect the ecosystem on the \"roof of the world.\""
-    },
-    {
-      "id": "8a233fd00b1497a6",
-      "title": "Israeli feels special connection to Harbin",
-      "link": "http://www.chinadaily.com.cn/a/201712/11/WS5a2e45aca310eefe3e9a2efe.html",
-      "source": "China Daily (PRC)",
-      "category": "formal",
-      "published": "2017-12-11T08:45:31+00:00",
-      "summary": "A young foreign man walks around the city, giving big hugs to the strangers he meets on the streets in Harbin, capital of Northeast China’s Heilongjiang province."
-    },
-    {
-      "id": "53cf3daec48e128d",
-      "title": "Honor mobile phone leading in AI speed",
-      "link": "http://www.chinadaily.com.cn/a/201712/11/WS5a2e4398a310eefe3e9a2ee3.html",
-      "source": "China Daily (PRC)",
-      "category": "formal",
-      "published": "2017-12-11T08:36:40+00:00",
-      "summary": "Many commentators have deemed 2017 to be year one for the artificial intelligence smartphone as iPhone X and Honor V10 launched into the highly competitive but uniform cellphone market. So will an intelligent phone be the next great breakthrough?"
-    },
-    {
-      "id": "93cc0bbccac987cc",
-      "title": "Xi’an security guard dies trying to save suicidal woman",
-      "link": "http://www.chinadaily.com.cn/a/201712/11/WS5a2e39c9a310eefe3e9a2ed4.html",
-      "source": "China Daily (PRC)",
-      "category": "formal",
-      "published": "2017-12-11T07:54:49+00:00",
-      "summary": "Police in Xi’an, Shaanxi province, are investigating the death of a security guard who tried to catch a woman who jumped from the 11th floor of a building, Huashang Daily reported on Monday."
-    },
-    {
-      "id": "c1aba7eb649fea4c",
-      "title": "'Naughty' elephant damages two vehicles in SW China",
-      "link": "http://www.chinadaily.com.cn/a/201712/11/WS5a2e2941a310eefe3e9a290b.html",
-      "source": "China Daily (PRC)",
-      "category": "formal",
-      "published": "2017-12-11T06:44:17+00:00",
-      "summary": "A wild Asian elephant turned a highway in southwest China's Yunnan province into its playground, damaging a minibus and a sedan Saturday afternoon."
-    },
-    {
-      "id": "2e36518ddbf3bfb5",
-      "title": "Algerian boy, 12, wins Shenzhen talent contest",
-      "link": "http://www.chinadaily.com.cn/a/201712/11/WS5a2e1cd9a310eefe3e9a28ac.html",
-      "source": "China Daily (PRC)",
-      "category": "formal",
-      "published": "2017-12-11T05:51:21+00:00",
-      "summary": "A 12-year-old Algerian boy was crowned winner of the eighth Shenzhen Expats Chinese Talent Competition on Sunday."
     }
   ]
 }
