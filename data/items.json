@@ -1,6 +1,42 @@
 {
-  "updated_at": "2026-12-09T22:28:41.224637+00:00",
+  "updated_at": "2026-12-10T10:42:48.323916+00:00",
   "items": [
+    {
+      "id": "7b02868fcd183bb1",
+      "title": "Sharp China: Politburo Meeting and CEWC; Congress Cracks Down on Chips; Nvidia-Gate Continues; Questions Before the G20 Summit",
+      "link": "https://sinocism.com/p/sharp-china-politburo-meeting-and",
+      "source": "Sinocism",
+      "category": "newsletter",
+      "published": "2026-12-10T10:01:57+00:00",
+      "summary": "Show Notes:"
+    },
+    {
+      "id": "5ed387bc5b3df060",
+      "title": "Podcast | Washington’s glaring export-control blind spot",
+      "link": "https://triviumchina.com/2026/12/10/washingtons-glaring-export-control-blind-spot/",
+      "source": "Trivium China",
+      "category": "newsletter",
+      "published": "2026-12-10T03:59:13+00:00",
+      "summary": "The US is racing to close export-control loopholes, but in doing so, US officials may be overlooking a huge strategic vulnerability. The US data center buildout still runs on Chinese optical transceivers, and Beijing has its own export licensing machinery to squeeze them. The upshot: Beijing hasn’t... Username Password Remember Me &#160; &#160; Forgot Password"
+    },
+    {
+      "id": "7e5b70c09da96bef",
+      "title": "Zhang Meiying: AI Could Transform Healthcare and Advance Health Equity in China",
+      "link": "https://www.eastisread.com/p/zhang-meiying-ai-could-transform",
+      "source": "East Is Read",
+      "category": "newsletter",
+      "published": "2026-12-10T01:41:12+00:00",
+      "summary": "Former senior political advisor outlines how AI could expand access to medical care, bring advanced diagnostics to underserved communities, and ease the administrative burden on healthcare workers."
+    },
+    {
+      "id": "834ce892d872e288",
+      "title": "November Price Data; Xi on literature and art; US-China AI; International anti-corruption work",
+      "link": "https://sinocism.com/p/november-price-data-xi-on-literature",
+      "source": "Sinocism",
+      "category": "newsletter",
+      "published": "2026-12-09T23:13:04+00:00",
+      "summary": "In this issue:\n\n1. November Price Data\n\n2. Messaging into the Central Economic Work Conference\n\n3. Xi on literature and art\n\n4. International anti-corruption work\n\n5. US-China AI competition"
+    },
     {
       "id": "c74f5da5f27ba53f",
       "title": "Beijing pilots China’s first insurance for assisted and autonomous driving",
@@ -8,7 +44,7 @@
       "source": "Trivium China",
       "category": "newsletter",
       "published": "2026-12-09T13:01:39+00:00",
-      "summary": "What happened: On December 8, Chinese media reported that China's first pilot commercial insurance product for smart connected EVs had gone on sale in Beijing, covering L2 through L4 vehicles. Built on standard terms from the Insurance Association of China (IAC), the pilot policy covers accidents du... Username Password Remember Me &#160; &#160; Forgot Password"
+      "summary": "What happened: On December 8, Chinese media reported that China's first pilot commercial insurance product for smart connected EVs had gone on sale in Beijing, covering L2 through L4 vehicles. Built on standard terms from the Insurance Association of China (IAC), the pilot policy covers accidents du..."
     },
     {
       "id": "594ba93a6d1aa7f1",
@@ -7164,42 +7200,6 @@
       "category": "formal",
       "published": "2017-12-12T00:28:27+00:00",
       "summary": "Sun Zhengcai, the former secretary of Chongqing Municipal Committee of the Communist Party of China, has been placed under investigation on suspicion of accepting bribes, according to the Supreme People's Procuratorate on Monday."
-    },
-    {
-      "id": "8a9924a4e64f059b",
-      "title": "Satellite lofted for first Arab country",
-      "link": "http://www.chinadaily.com.cn/a/201712/12/WS5a2f225ea3108bc8c67219dd.html",
-      "source": "China Daily (PRC)",
-      "category": "formal",
-      "published": "2017-12-12T00:27:08+00:00",
-      "summary": "A Chinese-made communications satellite became the first \"export\" of such a spacecraft to an Arab country when it was launched by China on Monday for Algeria."
-    },
-    {
-      "id": "0e3f6dec3ba5cf10",
-      "title": "Water diversion project drives environmental improvements and provides new jobs for locals",
-      "link": "http://www.chinadaily.com.cn/a/201712/12/WS5a2f1b86a3108bc8c672199a.html",
-      "source": "China Daily (PRC)",
-      "category": "formal",
-      "published": "2017-12-11T23:57:57+00:00",
-      "summary": "Green industries such as eco-agriculture and tourism are helping to raise living standards along the program's central route"
-    },
-    {
-      "id": "d836889c35421807",
-      "title": "Oldest Nanjing Massacre survivor dies at 100",
-      "link": "http://www.chinadaily.com.cn/a/201712/12/WS5a2f1571a3108bc8c6721964.html",
-      "source": "China Daily (PRC)",
-      "category": "formal",
-      "published": "2017-12-11T23:32:01+00:00",
-      "summary": "The oldest survivor of the Nanjing Massacre died on Sunday, and fewer than 100 survivors remain, the Memorial Hall of the Victims in the Nanjing Massacre said on Monday."
-    },
-    {
-      "id": "3522ed561cf1a048",
-      "title": "AIIB loans $250m for Beijing coal-to-gas conversion",
-      "link": "http://www.chinadaily.com.cn/a/201712/12/WS5a2f146aa3108bc8c6721954.html",
-      "source": "China Daily (PRC)",
-      "category": "formal",
-      "published": "2017-12-11T23:27:38+00:00",
-      "summary": "The Asian Infrastructure Investment Bank announced on Monday a $250 million loan for a natural gas project in Beijing, the bank's first such investment in China, to help cut coal use and improve air quality in the capital area."
     }
   ]
 }
