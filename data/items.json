@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-12T10:44:57.771163+00:00",
+  "updated_at": "2026-12-13T02:23:45.024406+00:00",
   "items": [
+    {
+      "id": "4e5863143be301ae",
+      "title": "Xi Jinping singles out three problems in China’s platform economy",
+      "link": "https://www.pekingnology.com/p/xi-jinping-singles-out-three-problems",
+      "source": "Pekingnology",
+      "category": "newsletter",
+      "published": "2026-12-12T13:41:25+00:00",
+      "summary": "Excessive commissions, forced price reductions, and algorithmic inducement: which Chinese companies should pay attention."
+    },
     {
       "id": "83e598bdad54844e",
       "title": "“We Are All Liang Jiecai,” Extra-Long Milk Tea, and the End of the Microdrama Wild West",
@@ -7191,15 +7200,6 @@
       "category": "newsletter",
       "published": "2026-02-15T13:17:21+00:00",
       "summary": "Tracking when Xi Jinping disappears."
-    },
-    {
-      "id": "2ef20faf27eb93d8",
-      "title": "Is China Leading the Robotics Revolution?",
-      "link": "https://chinapower.csis.org/china-industrial-robots/",
-      "source": "China Power (CSIS)",
-      "category": "analysis",
-      "published": "2026-02-12T13:00:00+00:00",
-      "summary": "<p>China’s robotics leaders are pioneering new innovations and eyeing new markets. This ChinaPower feature examines the growing role of robots in China’s economy and their geopolitical implications.</p>\n<p>The post <a href=\"https://chinapower.csis.org/china-industrial-robots/\">Is China Leading the Robotics Revolution?</a> appeared first on <a href=\"https://chinapower.csis.org\">ChinaPower Project</"
     }
   ]
 }
