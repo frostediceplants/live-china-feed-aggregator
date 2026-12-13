@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-13T02:23:45.024406+00:00",
+  "updated_at": "2026-12-13T16:29:25.003722+00:00",
   "items": [
+    {
+      "id": "ab6c5c4c4b1741c1",
+      "title": "Bi Xunlei: Management Failures behind China’s Lab-to-Factory Problem",
+      "link": "https://www.pekingnology.com/p/bi-xunlei-management-failures-behind",
+      "source": "Pekingnology",
+      "category": "newsletter",
+      "published": "2026-12-13T16:13:24+00:00",
+      "summary": "Chinese Academy of Sciences researcher highlights different timelines and incentives of science and industry."
+    },
+    {
+      "id": "cb18ac657d4e12f4",
+      "title": "The Maginot Trap of Nuclear AI",
+      "link": "https://www.chinatalk.media/p/the-maginot-trap-of-nuclear-ai",
+      "source": "ChinaTalk",
+      "category": "newsletter",
+      "published": "2026-12-13T11:48:28+00:00",
+      "summary": "How fixating on AI x nuclear catastrophe hides a more human danger"
+    },
     {
       "id": "4e5863143be301ae",
       "title": "Xi Jinping singles out three problems in China’s platform economy",
@@ -7182,24 +7200,6 @@
       "category": "analysis",
       "published": "2026-02-24T14:27:14+00:00",
       "summary": "<p>To shed light on the scope and impact of China’s sweeping military purges, the CSIS China Power Project constructed a database of over 100 senior officers who have been purged or potentially purged since 2022. This feature report summarizes insights from the data and reveals that the purges are far more extensive than previously understood.</p>\n<p>The post <a href=\"https://chinapower.csis.org/c"
-    },
-    {
-      "id": "6cb7f469c37a82dd",
-      "title": "Xi Jintao",
-      "link": "https://youshu.substack.com/p/xi-jintao",
-      "source": "Youshu",
-      "category": "newsletter",
-      "published": "2026-02-21T15:04:35+00:00",
-      "summary": "A question, a difference, and an anecdote."
-    },
-    {
-      "id": "81d967719e31d45c",
-      "title": "Missing in Action",
-      "link": "https://youshu.substack.com/p/missing-in-action",
-      "source": "Youshu",
-      "category": "newsletter",
-      "published": "2026-02-15T13:17:21+00:00",
-      "summary": "Tracking when Xi Jinping disappears."
     }
   ]
 }
