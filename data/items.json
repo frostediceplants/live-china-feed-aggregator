@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-15T22:46:19.155152+00:00",
+  "updated_at": "2026-12-16T10:06:38.029599+00:00",
   "items": [
+    {
+      "id": "4d827be7d4daa837",
+      "title": "ByteDance CEO on making enterprise AI a core business",
+      "link": "https://www.pekingnology.com/p/bytedance-ceo-on-making-enterprise",
+      "source": "Pekingnology",
+      "category": "newsletter",
+      "published": "2026-12-16T10:00:25+00:00",
+      "summary": "Liang Rubo reveals RMB 6.5 billion in enterprise ARR for Feishu and Doubao Work, highlights AI applications in China&#8217;s manufacturing sector, and discusses computing strategy and AI safety."
+    },
+    {
+      "id": "a959cee1f4718d16",
+      "title": "G-20; US-China; November economic data; Zhang Guoqing inspects AI firms; Xi on building a modern industrial system; Diseased pigs scandal",
+      "link": "https://sinocism.com/p/g-20-us-china-november-economic-data",
+      "source": "Sinocism",
+      "category": "newsletter",
+      "published": "2026-12-15T23:20:24+00:00",
+      "summary": "Shanghai Party Secretary Zhang Guoqing made an inspection Monday of the efforts to build&#8220;five centers&#8221; - economy, finance, trade, shipping and scientific and technological innovation. The Shanghai TV report him showed Zhang visiting the  ModelSpeed Space innovation community for large AI models and the Zhangjiang Laboratory, and receiving briefings from companies including MiniMax, TAR"
+    },
     {
       "id": "972736dbd988a9ca",
       "title": "DeepSeek taps Huawei Ascend chips to train new model",
@@ -7182,24 +7200,6 @@
       "category": "newsletter",
       "published": "2026-08-02T17:01:17+00:00",
       "summary": "The economist and adjunct professor at PKU examines investment&#8217;s relationship with consumption, how its returns should be assessed, and how the resulting debt should be understood."
-    },
-    {
-      "id": "a447abff3b409991",
-      "title": "Reading the July Politburo Meeting: More Support, Same Priorities",
-      "link": "https://www.pekingnology.com/p/reading-the-july-politburo-meeting",
-      "source": "Pekingnology",
-      "category": "newsletter",
-      "published": "2026-07-30T14:14:40+00:00",
-      "summary": "Beijing has sharpened its economic diagnosis and moved additional policies closer to deployment, while preparing an October plenum centered on Party discipline against corruption."
-    },
-    {
-      "id": "367bff407a882825",
-      "title": "July 2026 Politburo meeting; Fifth Plenum set for October; Signals of marginal, incremental policy support",
-      "link": "https://sinocism.com/p/july-2026-politburo-meeting-fifth",
-      "source": "Sinocism",
-      "category": "newsletter",
-      "published": "2026-07-30T12:59:37+00:00",
-      "summary": "The Politburo held its July meeting today. Some of the highlights:\n\n\n\n\n\nFifth Plenum scheduled for October, agenda is &#8220;to study major issues concerning the unremitting advancement of full and rigorous Party self-governance&#8221;;\n\n\n\nDiagnosis of economic situation section includes &#8220;it is necessary to attach great importance to the difficulties and challenges in economic performance &#"
     }
   ]
 }
