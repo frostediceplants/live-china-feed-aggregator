@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T01:20:14.604449+00:00",
+  "updated_at": "2026-12-17T07:38:48.501027+00:00",
   "items": [
     {
       "id": "84e3977b7852bb6c",
@@ -308,6 +308,15 @@
       "summary": "Xi Jinping is looking to head off a trade war with Europe without making major concessions. On December 13, Xi met separately with EU chiefs Ursula von der Leyen and António Costa and German Chancellor Friedrich Merz on the sidelines of the G20 summit in Miami. Notably, Xi explicitly acknowledged Ch..."
     },
     {
+      "id": "f332823719429dd2",
+      "title": "Qin Qingwu: China’s Economic Pressures at Street Level",
+      "link": "https://www.eastisread.com/p/qin-qingwu-chinas-economic-pressures",
+      "source": "East Is Read",
+      "category": "newsletter",
+      "published": "2026-12-14T03:11:30+00:00",
+      "summary": "A retired scholar in Shandong takes a closer look at what it takes to make a living selling pancakes and steamed buns."
+    },
+    {
       "id": "ab6c5c4c4b1741c1",
       "title": "Bi Xunlei: Management Failures behind China’s Lab-to-Factory Problem",
       "link": "https://www.pekingnology.com/p/bi-xunlei-management-failures-behind",
@@ -342,6 +351,15 @@
       "category": "blog",
       "published": "2026-12-11T23:18:07+00:00",
       "summary": "<p>This week on Chinese social media: the brutal killing of a Chinese chef in New York City, extra-long milk tea and new rules for microdramas.</p>\n<p>The post <a href=\"https://www.whatsonweibo.com/we-are-all-liang-jiecai-extra-long-milk-tea-and-the-end-of-the-microdrama-wild-west/\">“We Are All Liang Jiecai,” Extra-Long Milk Tea, and the End of the Microdrama Wild West</a> appeared first on <a hre"
+    },
+    {
+      "id": "a621e1ce0d7d49b5",
+      "title": "Sang Baichuan Flags Barriers Weighing on Foreign Firms in China in Qiushi",
+      "link": "https://www.eastisread.com/p/sang-baichuan-flags-barriers-weighing",
+      "source": "East Is Read",
+      "category": "newsletter",
+      "published": "2026-12-11T19:43:41+00:00",
+      "summary": "UIBE professor rejected talk of a foreign exodus in CPC flagship journal, while urging local gvts to rein in unlawful tax breaks and subsidies and remove operational barriers for foreign businesses."
     },
     {
       "id": "8bd12cb435a9a3d4",
@@ -7182,24 +7200,6 @@
       "category": "newsletter",
       "published": "2026-08-12T15:34:48+00:00",
       "summary": "Six months of Party mobilization"
-    },
-    {
-      "id": "081ce74146ebcd31",
-      "title": "Zhu Rongji passes",
-      "link": "https://youshu.substack.com/p/zhu-rongji-passes",
-      "source": "Youshu",
-      "category": "newsletter",
-      "published": "2026-08-12T12:47:38+00:00",
-      "summary": "A conservative with a liberal vibe"
-    },
-    {
-      "id": "d2201988e9772832",
-      "title": "AI Evals for the Situation Room, Explained",
-      "link": "https://www.chinatalk.media/p/ai-evals-for-the-situation-room-explained",
-      "source": "ChinaTalk",
-      "category": "newsletter",
-      "published": "2026-08-11T10:48:28+00:00",
-      "summary": "$25k contest to understand nuke happy models"
     }
   ]
 }
