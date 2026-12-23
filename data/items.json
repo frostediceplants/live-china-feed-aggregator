@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-23T01:46:21.630218+00:00",
+  "updated_at": "2026-12-23T08:28:55.176338+00:00",
   "items": [
+    {
+      "id": "7cdf29074d42b7ee",
+      "title": "Season’s Greetings from CCG",
+      "link": "https://www.pekingnology.com/p/seasons-greetings-from-ccg",
+      "source": "Pekingnology",
+      "category": "newsletter",
+      "published": "2026-12-23T07:44:16+00:00",
+      "summary": "We wish you and your families a wonderful Christmas, a joyful holiday season and a happy, healthy and peaceful New Year."
+    },
     {
       "id": "dbad9edf56b321f6",
       "title": "Shanghai’s War on Cheap Rides",
@@ -7191,15 +7200,6 @@
       "category": "blog",
       "published": "2026-08-22T09:37:25+00:00",
       "summary": "<p>How the two-person animated film Niu Lai turned its “ugly” visuals, dreamcore nostalgia, and remarkable cinema journey into a nationwide participatory meme.</p>\n<p>The post <a href=\"https://www.whatsonweibo.com/the-power-of-ugly-why-niu-lai-became-chinas-unlikeliest-box-office-hit/\">The Power of Ugly: Why Niu Lai Became China’s Unlikeliest Box-Office Hit</a> appeared first on <a href=\"https://w"
-    },
-    {
-      "id": "7879bbab08acaf7b",
-      "title": "Overcaffeinated in Indonesia",
-      "link": "https://www.chinatalk.media/p/overcaffeinated-in-indonesia",
-      "source": "ChinaTalk",
-      "category": "newsletter",
-      "published": "2026-08-21T10:19:24+00:00",
-      "summary": "ChinaTalk travel writing returns!"
     }
   ]
 }
