@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T15:29:55.905016+00:00",
+  "updated_at": "2026-12-24T20:49:00.463057+00:00",
   "items": [
     {
       "id": "5d85cd6e6bb31003",
@@ -9,6 +9,15 @@
       "category": "newsletter",
       "published": "2026-12-24T09:27:46+00:00",
       "summary": "CCG President says when it comes to AI, the world&#8217;s top two powers might finally have a shared business case"
+    },
+    {
+      "id": "5963f2f1e79c46e5",
+      "title": "28-day months and ten-hour shifts: two food-delivery riders in Shenzhen",
+      "link": "https://www.eastisread.com/p/28-day-months-and-ten-hour-shifts",
+      "source": "East Is Read",
+      "category": "newsletter",
+      "published": "2026-12-24T07:18:04+00:00",
+      "summary": "A veteran courier and a newcomer ride the same Shenzhen streets for very different reasons."
     },
     {
       "id": "140affd2263da7f2",
@@ -65,6 +74,15 @@
       "summary": "What the debate over &#8220;acknowledge&#8221; and &#8220;recognize&#8221; often overlooks: the Chinese texts of the very same diplomatic documents."
     },
     {
+      "id": "ea2c2b2f4fd8d3c4",
+      "title": "Wu Xiaoqiu: Improving Expectations Is Key to Boosting China’s Demand",
+      "link": "https://www.eastisread.com/p/wu-xiaoqiu-improving-expectations",
+      "source": "East Is Read",
+      "category": "newsletter",
+      "published": "2026-12-21T15:48:14+00:00",
+      "summary": "The economist urges a pivot toward consumption, raising household and worker incomes, strengthening social security, and &#8220;investing in people.&#8221;"
+    },
+    {
       "id": "7206f4ae5d584186",
       "title": "Podcast | Xi Jinping won the G20 by staying quiet",
       "link": "https://triviumchina.com/2026/12/21/podcast-xi-jinping-won-the-g20-by-staying-quiet/",
@@ -92,6 +110,15 @@
       "summary": "<p>Why Chinese social media turned on Olympic star Eileen Gu, and how dissecting her every move became known as “Gu-ology” (谷学).</p>\n<p>The post <a href=\"https://www.whatsonweibo.com/from-wow-to-witch-hunt-what-happened-to-eileen-gu-on-chinese-social-media/\">From “Wow” to “Witch Hunt”: What Happened to Eileen Gu on Chinese Social Media?</a> appeared first on <a href=\"https://www.whatsonweibo.com\">"
     },
     {
+      "id": "ac5996f9354422b1",
+      "title": "Wu Xinru assesses ten years of RMB internationalisation",
+      "link": "https://www.eastisread.com/p/wu-xinru-assesses-ten-years-of-rmb",
+      "source": "East Is Read",
+      "category": "newsletter",
+      "published": "2026-12-19T17:01:32+00:00",
+      "summary": "The economist examines why China&#8217;s currency thrives as a medium of exchange while structural limits hold back its role as an official store of value."
+    },
+    {
       "id": "a9a5e61b5a608334",
       "title": "Jin Liqun Weighs Shanghai’s Next Opening in Finance and AI",
       "link": "https://www.pekingnology.com/p/jin-liqun-weighs-shanghais-next-opening",
@@ -108,6 +135,15 @@
       "category": "newsletter",
       "published": "2026-12-19T16:17:29+00:00",
       "summary": "Beijing, May 7-8, 2027 | Resilient Globalization: Pathways of Global Governance Innovation and Inclusive Development."
+    },
+    {
+      "id": "257e92a66e4ed066",
+      "title": "All change with Xi’s 2026 inspections",
+      "link": "https://youshu.substack.com/p/all-change-with-xis-2026-inspections",
+      "source": "Youshu",
+      "category": "newsletter",
+      "published": "2026-12-19T13:51:21+00:00",
+      "summary": "Four small mysteries to ponder"
     },
     {
       "id": "8222f028f7000a12",
@@ -7164,42 +7200,6 @@
       "category": "newsletter",
       "published": "2026-08-24T10:08:34+00:00",
       "summary": "The political economy of AI &#8212; things are getting weird, it seems."
-    },
-    {
-      "id": "b91a8a47cbdc2522",
-      "title": "How AI Becomes a Political Crisis",
-      "link": "https://www.chinatalk.media/p/how-ai-becomes-a-political-crisis-432",
-      "source": "ChinaTalk",
-      "category": "newsletter",
-      "published": "2026-08-24T07:58:00+00:00",
-      "summary": "Unemployment, Data Center Backlash, and the Brewing Storm"
-    },
-    {
-      "id": "258e06bb01a310d0",
-      "title": "The CCP’s ‘post-1970s’ provincial high fliers (Part 1)",
-      "link": "https://youshu.substack.com/p/the-ccps-post-1970s-provincial-high",
-      "source": "Youshu",
-      "category": "newsletter",
-      "published": "2026-08-23T13:15:15+00:00",
-      "summary": "Like the sun at eight or nine in the morning[1]"
-    },
-    {
-      "id": "877d5b4540b90cf1",
-      "title": "When “Flexibility” Sounds Like an Insult",
-      "link": "https://www.pekingnology.com/p/when-flexibility-sounds-like-an-insult",
-      "source": "Pekingnology",
-      "category": "newsletter",
-      "published": "2026-08-23T12:31:55+00:00",
-      "summary": "The furore over a Peking University economist says as much about China&#8217;s precarious workers&#8212;and its battered faith in experts&#8212;as it does about one contentious phrase"
-    },
-    {
-      "id": "b46ea9f4a1f2a788",
-      "title": "Zhao Shukai: Rural Reform and the Limited Opening of Policymaking Power",
-      "link": "https://www.eastisread.com/p/zhao-shukai-rural-reform-and-the",
-      "source": "East Is Read",
-      "category": "newsletter",
-      "published": "2026-08-23T10:21:33+00:00",
-      "summary": "Local experimentation transformed policymaking, even as the redistribution of power remained limited and informal."
     }
   ]
 }
