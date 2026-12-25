@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-24T20:49:00.463057+00:00",
+  "updated_at": "2026-12-25T01:08:15.016955+00:00",
   "items": [
+    {
+      "id": "37e207beea6b760f",
+      "title": "What If ASML Needed Beijing’s Permission to Sell Lithography Machines?",
+      "link": "https://www.pekingnology.com/p/what-if-asml-needed-beijings-permission",
+      "source": "Pekingnology",
+      "category": "newsletter",
+      "published": "2026-12-24T21:13:41+00:00",
+      "summary": "Beijing could deploy Chinese versions of the de minimis and Foreign Direct Product Rules (FDPR) to restrict exports by foreign chipmaking equipment suppliers, including ASML, to the US"
+    },
     {
       "id": "5d85cd6e6bb31003",
       "title": "Henry Huiyao Wang: Will 2027 bring US-China mutually assured construction?",
@@ -7191,15 +7200,6 @@
       "category": "newsletter",
       "published": "2026-08-24T23:30:29+00:00",
       "summary": "In this issue: Xi meets Jordan&#8217;s king\n\nSixth Plenum of the CPC Central Commission for Discipline Inspection\n\n&#8220;Zhong Caiwen &#38047;&#25165;&#25991;&#8221; on the economy\n\nFiscal revenue grew in July \n\nFormaldehyde-dipped cabbage\n\nUS-China"
-    },
-    {
-      "id": "b02a19e54fbfa47b",
-      "title": "How AI Becomes a Political Crisis",
-      "link": "https://www.chinatalk.media/p/how-ai-becomes-a-political-crisis",
-      "source": "ChinaTalk",
-      "category": "newsletter",
-      "published": "2026-08-24T10:08:34+00:00",
-      "summary": "The political economy of AI &#8212; things are getting weird, it seems."
     }
   ]
 }
