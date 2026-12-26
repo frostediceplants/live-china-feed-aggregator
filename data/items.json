@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-26T06:43:11.236882+00:00",
+  "updated_at": "2026-12-26T13:47:12.206603+00:00",
   "items": [
+    {
+      "id": "e64240feb50c8f2e",
+      "title": "Tibet",
+      "link": "https://www.chinatalk.media/p/tibet",
+      "source": "ChinaTalk",
+      "category": "newsletter",
+      "published": "2026-12-26T12:47:11+00:00",
+      "summary": "A modern history"
+    },
     {
       "id": "7aa104849dc47711",
       "title": "Sang Baichuan: High-Standard Opening Up Calls for More Transparent Decision-Making",
@@ -7191,15 +7200,6 @@
       "category": "newsletter",
       "published": "2026-08-25T22:26:40+00:00",
       "summary": "PRC response to &#8220;Economic D-Day&#8221; - The Foreign Ministry spokesperson said Tuesday:\n\n\n\nChina&#8217;s cooperation with Iran has always been conducted within the framework of international law and should not be interfered with or undermined. China is closely following relevant developments and will take all necessary measures to resolutely safeguard its rights and interests.\n\nThe US gover"
-    },
-    {
-      "id": "c78c2b3a60604fad",
-      "title": "A Hit Chinese Legal Drama Reopens an Old Question About Lawyers",
-      "link": "https://www.pekingnology.com/p/a-hit-chinese-legal-drama-reopens",
-      "source": "Pekingnology",
-      "category": "newsletter",
-      "published": "2026-08-25T16:20:14+00:00",
-      "summary": "China&#8217;s most famous law professor elaborates on the production by the country&#8217;s highest court and procuratorate"
     }
   ]
 }
