@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-29T15:58:18.652986+00:00",
+  "updated_at": "2026-12-29T22:07:33.265491+00:00",
   "items": [
+    {
+      "id": "387f26b6623282ab",
+      "title": "Poisoned by the cure",
+      "link": "https://www.pekingnology.com/p/poisoned-by-the-cure",
+      "source": "Pekingnology",
+      "category": "newsletter",
+      "published": "2026-12-29T18:04:09+00:00",
+      "summary": "A Chinese doctor's death exposes the enduring alliance of commercial quackery, public power, and cultural superstition."
+    },
     {
       "id": "4b6f0b280609cf8c",
       "title": "Tibet, 1976-Today",
@@ -7191,15 +7200,6 @@
       "category": "newsletter",
       "published": "2026-08-28T10:05:01+00:00",
       "summary": "\"Glossy coat, shiny fur, I&#8217;m a beautiful little piggy\""
-    },
-    {
-      "id": "2f68de97f0ed2f8a",
-      "title": "Sharp China: Five US-China (and Russia) Questions; Cabbage with Formaldehyde; The Continuing Tax Crackdown; Unitree Stock Down 45%",
-      "link": "https://sinocism.com/p/sharp-china-five-us-china-and-russia",
-      "source": "Sinocism",
-      "category": "newsletter",
-      "published": "2026-08-27T09:57:36+00:00",
-      "summary": "Listen now | Show Notes:"
     }
   ]
 }
