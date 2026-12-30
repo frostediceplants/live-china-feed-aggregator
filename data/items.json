@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-30T09:55:47.179797+00:00",
+  "updated_at": "2026-12-30T17:31:03.687899+00:00",
   "items": [
+    {
+      "id": "fbc678e2bb715b28",
+      "title": "Zhou Qiren slams Shanghai’s new ride-hailing regulations",
+      "link": "https://www.pekingnology.com/p/zhou-qiren-slams-shanghais-new-ride",
+      "source": "Pekingnology",
+      "category": "newsletter",
+      "published": "2026-12-30T12:55:02+00:00",
+      "summary": "Prominent Chinese economist warns against artificial scarcity, administrative monopolies, and depriving workers of their livelihoods in the name of regulation at China&#8217;s economic capital."
+    },
     {
       "id": "387f26b6623282ab",
       "title": "Poisoned by the cure",
@@ -18,6 +27,15 @@
       "category": "newsletter",
       "published": "2026-12-29T10:11:41+00:00",
       "summary": "A political history"
+    },
+    {
+      "id": "0b0189df0b03ecfc",
+      "title": "Zhu Min’s strategy briefing on Chinese enterprises going global",
+      "link": "https://www.eastisread.com/p/zhu-mins-strategy-briefing-on-chinese",
+      "source": "East Is Read",
+      "category": "newsletter",
+      "published": "2026-12-28T19:01:36+00:00",
+      "summary": "Former PBOC Deputy Governor and former IMF Deputy Managing Director tells Chinese manufacturers to price geopolitics into every move and put compliance first when going global."
     },
     {
       "id": "32e7cefa2a55d812",
@@ -45,6 +63,15 @@
       "category": "newsletter",
       "published": "2026-12-25T22:20:30+00:00",
       "summary": "From &#8220;Don&#8217;t Discuss State Affairs&#8221; to the CPTPP, from the outspoken UIBE professor"
+    },
+    {
+      "id": "aaa33209550b873d",
+      "title": "Zhu Xian on RMB internationalisation: gradualism has its limits",
+      "link": "https://www.eastisread.com/p/zhu-xian-on-rmb-internationalisation",
+      "source": "East Is Read",
+      "category": "newsletter",
+      "published": "2026-12-25T17:46:20+00:00",
+      "summary": "Former VP of the World Bank and the New Development Bank says capital account convertibility remains an inevitable hurdle for the RMB to become a truly international currency."
     },
     {
       "id": "37e207beea6b760f",
@@ -7173,33 +7200,6 @@
       "category": "newsletter",
       "published": "2026-08-30T22:23:14+00:00",
       "summary": "This month&#8217;s digest pulls in different directions&#8212;insofar as we can follow a single thread, it is that of traditional systems being swept away and of &#8220;changes unseen in a century&#8221; coming to pass: in discussions of nuclear proliferation, the Cold War nuclear order has &#8220;irreversibly come to an end&#8221;; in the Middle East, the US security architecture is crumbling; in"
-    },
-    {
-      "id": "f0137e9d19826ce9",
-      "title": "Blame Games & Bad Signs: Nepal–Tibet Floods, Huawei’s Toilet Trouble, “Screwed” Graduates",
-      "link": "https://www.whatsonweibo.com/blame-games-bad-signs-the-nepal-tibet-floods-huaweis-toilet-trouble-screwed-graduates/",
-      "source": "What's on Weibo",
-      "category": "blog",
-      "published": "2026-08-30T18:15:10+00:00",
-      "summary": "<p>How the Nepal–Tibet floods are being discussed on Chinese social media. From solidarity and sadness over Gyirong to censorship and anger at Taiwanese, Indian, and Western media.</p>\n<p>The post <a href=\"https://www.whatsonweibo.com/blame-games-bad-signs-the-nepal-tibet-floods-huaweis-toilet-trouble-screwed-graduates/\">Blame Games &amp; Bad Signs: Nepal–Tibet Floods, Huawei’s Toilet Trouble, “Sc"
-    },
-    {
-      "id": "39bac2d7b5b4aa18",
-      "title": "The CCP’s ‘post-1970s’ provincial high fliers (Part 2)",
-      "link": "https://youshu.substack.com/p/the-ccps-post-1970s-provincial-high-8b4",
-      "source": "Youshu",
-      "category": "newsletter",
-      "published": "2026-08-29T13:17:12+00:00",
-      "summary": "SOE managers dominate - as do connections with key people in Beijing."
-    },
-    {
-      "id": "38e73f241c03cbfb",
-      "title": "How the U.S. and China Are Meme-ifying Modern War",
-      "link": "https://www.chinatalk.media/p/how-the-us-and-china-are-meme-ifying",
-      "source": "ChinaTalk",
-      "category": "newsletter",
-      "published": "2026-08-28T10:05:01+00:00",
-      "summary": "\"Glossy coat, shiny fur, I&#8217;m a beautiful little piggy\""
     }
   ]
 }
