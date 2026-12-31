@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-30T22:58:07.090195+00:00",
+  "updated_at": "2026-12-31T03:35:09.468821+00:00",
   "items": [
+    {
+      "id": "76c4b976d7b2395d",
+      "title": "China’s new food delivery rules: an early warning revisited",
+      "link": "https://www.pekingnology.com/p/chinas-new-food-delivery-rules-an",
+      "source": "Pekingnology",
+      "category": "newsletter",
+      "published": "2026-12-31T00:20:29+00:00",
+      "summary": "Eighteen days before Beijing&#8217;s latest regulatory move, Pekingnology flagged an overlooked remark by Xi Jinping and its implications for China&#8217;s food delivery platforms."
+    },
     {
       "id": "fbc678e2bb715b28",
       "title": "Zhou Qiren slams Shanghai’s new ride-hailing regulations",
@@ -7191,15 +7200,6 @@
       "category": "newsletter",
       "published": "2026-08-31T10:57:35+00:00",
       "summary": "Homer, Shakespeare, and Kim Il Sung. Plus: nyc&#8217;s best fish head"
-    },
-    {
-      "id": "366fb41b9d26cc76",
-      "title": "Changes Unseen, Strategies Uncharted | Sinification: August 2026",
-      "link": "https://sinocism.com/p/changes-unseen-strategies-uncharted",
-      "source": "Sinocism",
-      "category": "newsletter",
-      "published": "2026-08-30T22:23:14+00:00",
-      "summary": "This month&#8217;s digest pulls in different directions&#8212;insofar as we can follow a single thread, it is that of traditional systems being swept away and of &#8220;changes unseen in a century&#8221; coming to pass: in discussions of nuclear proliferation, the Cold War nuclear order has &#8220;irreversibly come to an end&#8221;; in the Middle East, the US security architecture is crumbling; in"
     }
   ]
 }
