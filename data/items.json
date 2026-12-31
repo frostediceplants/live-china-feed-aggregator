@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-31T11:37:25.962460+00:00",
+  "updated_at": "2026-12-31T19:02:23.398159+00:00",
   "items": [
+    {
+      "id": "d29b7e5e9ec6a39e",
+      "title": "How Chinese citizens see the world in 2026",
+      "link": "https://www.pekingnology.com/p/how-chinese-citizens-see-the-world",
+      "source": "Pekingnology",
+      "category": "newsletter",
+      "published": "2026-12-31T13:12:10+00:00",
+      "summary": "A rare annual mainland Chinese survey finds greater optimism about U.S.-China relations, declining support for further opening, and optimism for AI."
+    },
+    {
+      "id": "9c2b58580920490d",
+      "title": "ChinaTalk in 2026 and 2027",
+      "link": "https://www.chinatalk.media/p/chinatalk-in-2026-and-2027",
+      "source": "ChinaTalk",
+      "category": "newsletter",
+      "published": "2026-12-31T12:09:22+00:00",
+      "summary": "note from Jordan on research agenda, top pods, and satire songs"
+    },
     {
       "id": "a4c9e405c580a62a",
       "title": "China in 100 Words: The Terms and Trends That Defined 2026",
@@ -7182,24 +7200,6 @@
       "category": "newsletter",
       "published": "2026-09-01T20:27:10+00:00",
       "summary": "What happened: On August 26, Reuters reported that Moonshot AI is negotiating with Microsoft, Amazon, and Google to host Kimi K3 on their clouds in exchange for up to 30% of the revenue those services generate. It would be the first large revenue-sharing pact between a Chinese AI lab and a major US..."
-    },
-    {
-      "id": "b20020812593976c",
-      "title": "China's Rare Earths Duopoly",
-      "link": "https://www.chinatalk.media/p/chinas-rare-earths-duopoly",
-      "source": "ChinaTalk",
-      "category": "newsletter",
-      "published": "2026-09-01T10:03:39+00:00",
-      "summary": "If you know anything about rare earths, you know China is great at digging them up and refining them, while America sucks at both."
-    },
-    {
-      "id": "795f3263c2d78c76",
-      "title": "The disaster in Nepal and Tibet; Xi at the SCO; Supporting consumption; National Defense Mobilization Law; Signals for PRC-US AI dialogue; New era for real estate",
-      "link": "https://sinocism.com/p/the-disaster-in-nepal-and-tibet-xi",
-      "source": "Sinocism",
-      "category": "newsletter",
-      "published": "2026-08-31T23:01:59+00:00",
-      "summary": "In this issue: The disaster in Nepal and Tibet\n\nXi at the SCO\n\nState Council Executive meeting\n\nMeasures to expand and upgrade consumer goods consumption\n\nRevised National Defense Mobilization Law\n\nSignals for PRC-US AI dialogue\n\nCracking down excessive competition in the domestic auto market\n\nNew era for real estate"
     }
   ]
 }
