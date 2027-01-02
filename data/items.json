@@ -1,6 +1,24 @@
 {
-  "updated_at": "2027-01-02T09:59:35.811545+00:00",
+  "updated_at": "2027-01-02T16:51:41.682432+00:00",
   "items": [
+    {
+      "id": "6a59bb9d66521221",
+      "title": "Mao Yushi (1929–2027): A Leading Voice for China’s Market Reforms",
+      "link": "https://www.pekingnology.com/p/mao-yushi-19292027-a-leading-voice",
+      "source": "Pekingnology",
+      "category": "newsletter",
+      "published": "2027-01-02T16:05:51+00:00",
+      "summary": "The influential Chinese economist and public intellectual, who died at 98, on the failures of central planning, the achievements of market-oriented reforms, and China&#8217;s unfinished reform agenda."
+    },
+    {
+      "id": "a681520f646ec601",
+      "title": "China’s Best Music of 2026",
+      "link": "https://www.chinatalk.media/p/chinas-best-music-of-2026",
+      "source": "ChinaTalk",
+      "category": "newsletter",
+      "published": "2027-01-02T12:10:34+00:00",
+      "summary": "my fav post of the year"
+    },
     {
       "id": "3c891cd8d4c7e7c9",
       "title": "Mapping the world’s $23 trillion public development finance landscape",
@@ -7182,24 +7200,6 @@
       "category": "newsletter",
       "published": "2026-09-02T10:33:42+00:00",
       "summary": "What Beijing&#8217;s Taiwan Affairs Office Said This Week"
-    },
-    {
-      "id": "9c8a9ba0e9343499",
-      "title": "Finance veteran Zhu Zhongming to become Shanghai mayor",
-      "link": "https://triviumchina.com/2026/09/02/finance-veteran-zhu-zhongming-to-become-shanghai-mayor/",
-      "source": "Trivium China",
-      "category": "newsletter",
-      "published": "2026-09-02T10:22:33+00:00",
-      "summary": "Shanghai is getting a new mayor. On August 29, media reported that Zhu Zhongming, 54, has taken over as Party secretary of the Shanghai municipal government from Gong Zheng, 66, who has retired. The government Party secretary post customarily goes to the mayor, so Zhu is expected to be named mayor ..."
-    },
-    {
-      "id": "30bfe48d4f5e49f9",
-      "title": "Cyber Apocalypse, Now?",
-      "link": "https://www.chinatalk.media/p/cyber-apocalypse-now",
-      "source": "ChinaTalk",
-      "category": "newsletter",
-      "published": "2026-09-02T09:56:33+00:00",
-      "summary": "The Hugging Face hack, crime, and nation states with AI cyber"
     }
   ]
 }
