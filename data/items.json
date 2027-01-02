@@ -1,6 +1,24 @@
 {
-  "updated_at": "2027-01-01T22:16:08.546183+00:00",
+  "updated_at": "2027-01-02T02:50:26.098656+00:00",
   "items": [
+    {
+      "id": "3c891cd8d4c7e7c9",
+      "title": "Mapping the world’s $23 trillion public development finance landscape",
+      "link": "https://www.pekingnology.com/p/mapping-the-worlds-23-trillion-public",
+      "source": "Pekingnology",
+      "category": "newsletter",
+      "published": "2027-01-02T01:07:04+00:00",
+      "summary": "An introduction to the world&#8217;s first comprehensive database of public development banks and development financing institutions, initiated by researchers at Peking University and freely available."
+    },
+    {
+      "id": "1ce7ba189b3b8f3e",
+      "title": "Zhu Tian: China’s economic problems are entirely fixable",
+      "link": "https://www.eastisread.com/p/zhu-tian-chinas-economic-problems",
+      "source": "East Is Read",
+      "category": "newsletter",
+      "published": "2027-01-01T02:30:47+00:00",
+      "summary": "The economist says China suffers from a demand shortfall, not structural decay, and calls for multitrillion-yuan fiscal stimulus to fix it."
+    },
     {
       "id": "d29b7e5e9ec6a39e",
       "title": "How Chinese citizens see the world in 2026",
@@ -27,6 +45,24 @@
       "category": "blog",
       "published": "2026-12-31T11:34:58+00:00",
       "summary": "<p>The ultimate guide to 100 Chinese buzzwords, expressions, and trending terms that defined 2026, reflecting a year of social, cultural, economic, and technological change in China.</p>\n<p>The post <a href=\"https://www.whatsonweibo.com/the-100-buzzwords-phrases-defining-chinas-2026/\">China in 100 Words: The Terms and Trends That Defined 2026</a> appeared first on <a href=\"https://www.whatsonweibo"
+    },
+    {
+      "id": "21266b648cc74170",
+      "title": "Behind China’s WorldSkills success: investing in skilled workers",
+      "link": "https://www.eastisread.com/p/behind-chinas-worldskills-success",
+      "source": "East Is Read",
+      "category": "newsletter",
+      "published": "2026-12-31T11:18:42+00:00",
+      "summary": "China&#8217;s approach to vocational training combines public investment, close ties with industry, and an expanding network of international cooperation."
+    },
+    {
+      "id": "6897d7c5e702d3ae",
+      "title": "Huawei’s Trillion-Yuan Milestone Comes with Self-Criticism — in Chinese",
+      "link": "https://www.eastisread.com/p/huaweis-trillion-yuan-milestone-comes",
+      "source": "East Is Read",
+      "category": "newsletter",
+      "published": "2026-12-31T05:42:16+00:00",
+      "summary": "Huawei expects to cross the trillion-yuan revenue threshold and is betting big on AI infrastructure. But its Chinese-language message also warns of the dangers of its own success."
     },
     {
       "id": "76c4b976d7b2395d",
@@ -7164,42 +7200,6 @@
       "category": "newsletter",
       "published": "2026-09-02T09:56:33+00:00",
       "summary": "The Hugging Face hack, crime, and nation states with AI cyber"
-    },
-    {
-      "id": "bb82eeb25631088d",
-      "title": "Li Qiang meets with US business delegation",
-      "link": "https://triviumchina.com/2026/09/02/li-qiang-meets-with-us-business-delegation/",
-      "source": "Trivium China",
-      "category": "newsletter",
-      "published": "2026-09-02T09:19:44+00:00",
-      "summary": "Premier Li Qiang wants American companies to USCB-seize opportunities in China. On September 1, Li met with a delegation of the Board of Directors of the US-China Business Council (USCBC), led by USCBC chair and Visa CEO Ryan McInerney. Li touted the potential of commercial integration to stabilize ..."
-    },
-    {
-      "id": "e9c283454efdf1b3",
-      "title": "China scraps a 32-year dividend tax break for foreign individuals",
-      "link": "https://triviumchina.com/2026/09/02/china-scraps-a-32-year-dividend-tax-break-for-foreign-individuals/",
-      "source": "Trivium China",
-      "category": "newsletter",
-      "published": "2026-09-02T09:12:16+00:00",
-      "summary": "It's getting less and less fun to be a laowai in China. On September 1, the finance ministry (MoF) and the tax authority (STA) ended the exemption on dividends that foreign individuals draw from foreign-invested enterprises, effective the same day. Some context: The break was established in 1994 in ..."
-    },
-    {
-      "id": "e00ec9a734ce65e9",
-      "title": "Xi at the SCO; China’s global strategy; Li Qiang meets US business leaders; Taxing foreigners; Overseas guidelines for PRC automakers",
-      "link": "https://sinocism.com/p/xi-at-the-sco-chinas-global-strategy",
-      "source": "Sinocism",
-      "category": "newsletter",
-      "published": "2026-09-01T22:10:03+00:00",
-      "summary": "In this issue:\n\n\n\n\n\nXi at the SCO\n\n\n\nChina&#8217;s global strategy\n\n\n\nLi Qiang meets US business delegation\n\n\n\nTax changes for foreigners\n\n\n\nAuto industry overseas conduct guidelines\n\n\n\nLatest issue of Qiushi"
-    },
-    {
-      "id": "547d7b4fd5878180",
-      "title": "Moonshot seeks revenue share from US cloud giants",
-      "link": "https://triviumchina.com/2026/09/02/moonshot-seeks-revenue-share-from-us-cloud-giants/",
-      "source": "Trivium China",
-      "category": "newsletter",
-      "published": "2026-09-01T20:27:10+00:00",
-      "summary": "What happened: On August 26, Reuters reported that Moonshot AI is negotiating with Microsoft, Amazon, and Google to host Kimi K3 on their clouds in exchange for up to 30% of the revenue those services generate. It would be the first large revenue-sharing pact between a Chinese AI lab and a major US..."
     }
   ]
 }
